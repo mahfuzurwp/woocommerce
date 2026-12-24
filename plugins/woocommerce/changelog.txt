@@ -1,0 +1,4 @@
+*** WooCommerce ***
+
+2026-12-29 - Version 12.1.0.30
+* Update - Deploy of WooCommerce 12.1.0.30
